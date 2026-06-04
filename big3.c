@@ -1,24 +1,16 @@
 #include <stdio.h>
+int biggest3() 
+{
+    int a, b, c, largest;
 
-biggest3() {
-    int num1, num2, num3, largest;
-
-    // Take three numbers as input from the user
     printf("Enter three integers: ");
-    scanf("%d %d %d", &num1, &num2, &num3);
+    scanf("%d %d %d", &a, &b, &c);
 
-    // Logic using if-else statements
-    if (num1 >= num2 && num1 >= num3) {
-        largest = num1;
-    } else if (num2 >= num1 && num2 >= num3) {
-        largest = num2;
-    } else {
-        largest = num3;
-    }
+    // Single line logic to determine the max value
+    largest = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
 
-    // Print the largest number
     printf("The largest number is: %d\n", largest);
-
 //return 0;
 }
+
 
